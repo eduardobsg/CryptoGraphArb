@@ -19,13 +19,13 @@ pip install -r requirements.txt
 Lastly, run the code:
 
 ```bash
-python cryptocompare_scraper.py
+python coinbase_scraper.py
 python graph_arbitrage.py
 ```
 
 ## Overview
 
-- `cryptocompare_scraper.py` downloads the raw data, creating `pairs_list.json`, `binance_data/` and `snapshot.csv`.
+- `coinbase_scraper.py` downloads the raw data, creating `snapshot.csv`.
 - `graph_arbitrage.py` processes this data and puts it into a graph, before running Bellman-Ford to find arbitrage opportunities.
 
 ## Your turn
